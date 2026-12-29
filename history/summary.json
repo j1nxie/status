@@ -10,9 +10,9 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 284,
-    "timeDay": 155,
-    "timeWeek": 200,
+    "time": 285,
+    "timeDay": 335,
+    "timeWeek": 236,
     "timeMonth": 237,
     "timeYear": 275,
     "dailyMinutesDown": {}
@@ -23,7 +23,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/closure.rylie.moe.ico",
     "slug": "closure-api",
     "status": "down",
-    "uptime": "19.17%",
+    "uptime": "19.15%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -34,7 +34,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-28": 336,
+      "2026-12-29": 396,
+      "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -397,8 +398,7 @@
       "2026-01-02": 1440,
       "2026-01-01": 1440,
       "2025-12-31": 1440,
-      "2025-12-30": 1440,
-      "2025-12-29": 1440
+      "2025-12-30": 1440
     }
   },
   {
@@ -411,11 +411,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.50%",
+    "uptimeYear": "99.51%",
     "time": 775,
-    "timeDay": 669,
-    "timeWeek": 756,
-    "timeMonth": 738,
+    "timeDay": 830,
+    "timeWeek": 766,
+    "timeMonth": 739,
     "timeYear": 732,
     "dailyMinutesDown": {
       "2026-01-01": 21,
@@ -446,9 +446,9 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.51%",
-    "time": 805,
-    "timeDay": 549,
-    "timeWeek": 675,
+    "time": 804,
+    "timeDay": 791,
+    "timeWeek": 688,
     "timeMonth": 764,
     "timeYear": 738,
     "dailyMinutesDown": {
